@@ -10,7 +10,6 @@ codes/scripts/audio/pretrained_models/*
 data/*
 
 # IDEs
-.vscode
 .idea/
 
 experiments/disco*
@@ -118,7 +117,6 @@ celerybeat-schedule
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -167,3 +165,5 @@ NOTES_unredacted.md
 pyfastmp3decoder/
 
 !experiments/custom_language_gpt.yml
+config.bat
+node_modules
