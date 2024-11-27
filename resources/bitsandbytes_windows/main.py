@@ -16,6 +16,10 @@ evaluation:
         - based on that set the default path
 """
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import ctypes
 
 from .paths import determine_cuda_runtime_lib_path
